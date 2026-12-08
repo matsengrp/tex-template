@@ -15,6 +15,8 @@ These apply to every edit, whether or not that agent is invoked:
 - One sentence per line in the TeX source. Preserve it.
 - Use an em-dash only when every alternative is less elegant (machine-written prose overuses them).
 - Never remove or modify an initialed `%` comment (`%EM`, `%JH`, ...) yourself. When an edit addresses one, say so and offer to delete it. The comment's authors decide.
+- Put a comment on the line directly above the text it refers to.
+- Claude marks its own questions and notes with `%CC`.
 
 For live line-by-line editing with the author, use /bip-edit.
 

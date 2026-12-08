@@ -83,3 +83,6 @@ The repository automatically builds PDFs on push/PR and uploads them as artifact
 **Never remove or modify an initialed comment yourself.** Preserve every `%<initials>` comment verbatim across edits, even when the surrounding text is rewritten. When an edit addresses one, say so and offer to delete it. The comment's authors decide.
 
 Plain `%` comments without initials (TODO notes, section markers, etc.) may be edited or removed normally.
+
+- Put a comment on the line directly above the text it refers to.
+- Claude marks its own questions and notes with `%CC`.
